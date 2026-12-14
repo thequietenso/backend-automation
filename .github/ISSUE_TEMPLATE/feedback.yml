@@ -1,0 +1,21 @@
+name: Preview feedback
+description: Share a nonsensitive usability or documentation suggestion.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use synthetic examples only. No .env, DB URLs, credentials, private specs or raw evidence. Security disclosures must use SECURITY.md, not this public form."
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal and current friction
+      description: What supported workflow were you trying to use?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement and limits
+      description: Explain the user benefit without asking to bypass approvals or database boundaries.
+    validations:
+      required: true

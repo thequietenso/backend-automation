@@ -1,0 +1,12 @@
+{
+  "name": "inventory-fixture",
+  "version": "1.0.0",
+  "dependencies": {
+    "@nestjs/common": "^11.0.0",
+    "@prisma/client": "6.0.0"
+  },
+  "scripts": {
+    "preinstall": "node -e \"require('fs').writeFileSync('SCRIPT_EXECUTED','unsafe')\"",
+    "build": "node -e \"require('fs').writeFileSync('SCRIPT_EXECUTED','unsafe')\""
+  }
+}

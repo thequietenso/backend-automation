@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/nestjs/jwt/master/README.md",
+      "status": 200,
+      "bytes": 8841,
+      "sha256": "b125001d91628b62632c275303c35af7f843679cd147beda0904504debc8aeed",
+      "retrievedAt": "2026-11-17T22:21:03.785745+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ranisalt/node-argon2/master/README.md",
+      "status": 200,
+      "bytes": 9693,
+      "sha256": "d336d4de9710ffff2477e72a64fb89c305211f2e2812e888c5e47bf84713cadb",
+      "retrievedAt": "2026-11-17T22:21:04.263301+00:00"
+    },
+    {
+      "url": "https://docs.nestjs.com/security/authentication",
+      "status": 200,
+      "bytes": 1041644,
+      "sha256": "b56ef1b4d9c8eded5ca62bad155dfa5d66f0d8a43c4da6758e145ccd8d17e2a8",
+      "retrievedAt": "2026-11-17T22:21:06.101250+00:00"
+    },
+    {
+      "url": "https://www.prisma.io/docs/orm/prisma-client/queries/transactions",
+      "status": 200,
+      "bytes": 558371,
+      "sha256": "21c57c020b8496f387b8d3bdf590731081ebeb4d1468ccda49d7830bded59743",
+      "retrievedAt": "2026-11-17T22:21:07.699666+00:00"
+    },
+    {
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "status": 200,
+      "bytes": 96644,
+      "sha256": "9fdf8b41477e641594832cebd4dbb388d8d61ebe71c7d3a4bdec21d235fc8556",
+      "retrievedAt": "2026-11-17T22:21:09.475571+00:00"
+    }
+  ],
+  "releaseApiEvidence": "Exact npm tarball declarations @nestjs/jwt@12.0.5 and argon2@0.45.2 read before implementation; generated Prisma 7.10.1 client compilation and real PostgreSQL acceptance verify transaction/updateManyAndReturn APIs."
+}

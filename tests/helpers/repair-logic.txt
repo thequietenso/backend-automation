@@ -1,0 +1,7 @@
+import { Injectable } from '@nestjs/common';
+import { PrismaService } from '../prisma/prisma.service.js';
+@Injectable()
+export class NotesLogic {
+ constructor(private readonly prisma: PrismaService) {}
+ list(ownerId: string) { return this.prisma.note.findMany({where:{ownerId},select:{id:true,title:true},orderBy:{title:'asc'}}); }
+}

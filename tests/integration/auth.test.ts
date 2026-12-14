@@ -1,0 +1,3 @@
+import { authIntegration } from '../helpers/auth-integration.js';
+const cases = ['current_account_role_eligibility','local_admin_bootstrap_is_explicit_secure_and_create_only', 'password_is_argon2id_hash', 'registration_cannot_choose_admin', 'missing_invalid_expired_token_is_401', 'disabled_account_is_denied', 'logout_revokes_session', 'password_change_revokes_refresh', 'refresh_reuse_revokes_family', 'concurrent_refresh_has_one_winner', 'refresh_expiry_and_forgery_are_denied', 'auth_responses_and_logs_omit_hashes', 'generic_login_failures_and_throttle', 'cors_and_cookie_transport', 'cross_user_read_is_denied', 'role_demotion_applies_to_old_access_token', 'protected_notes_crud_and_owner_spoofing'];
+authIntegration(cases, 'standard');

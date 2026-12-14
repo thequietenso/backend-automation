@@ -1,0 +1,21 @@
+{
+  "retrievedAt": "2026-11-17T21:30:48Z",
+  "purpose": "Primary-source API checks; live build/PostgreSQL tests separately establish pinned release behavior",
+  "documents": [
+    { "url": "https://docs.nestjs.com/fundamentals/testing", "bytes": 270454, "sha256": "47f3cfd34257b14e9833cd1a97ab6a0fd310cea5c8b0d202e222420124ce0d40", "verifiedTopic": "Test.createTestingModule and overrideProvider for test-only DI overrides" },
+    { "url": "https://www.prisma.io/docs/orm/prisma-schema/data-model/relations/one-to-many-relations", "bytes": 415744, "sha256": "5b364f5d95cb34f2d16e1d47e82bed7a0081405b5fe4bc17ea4b44aa98dad239", "verifiedTopic": "required relation scalar and fields/references; unique parent key" },
+    { "url": "https://www.prisma.io/docs/orm/reference/prisma-config-reference", "bytes": 825537, "sha256": "eae6eeeb3ffa4a2850cc50df33178d9299207592f6b5c0ade91ac63da808f378", "verifiedTopic": "defineConfig with schema, migrations.path and datasource.url" },
+    { "url": "https://raw.githubusercontent.com/typestack/class-validator/develop/README.md", "bytes": 57100, "sha256": "e4b030c1a0d31c096fcbaf6867d4e6272d67b63b65d37a5d34cff815d461c920", "verifiedTopic": "string validation decorator APIs; behavior exercised against recipe-pinned release" },
+    { "url": "https://docs.docker.com/reference/cli/docker/container/port/", "bytes": 448264, "sha256": "fb6aeac854d1868a378cbcdb21c2fb3a584e5e25c32420a4dc508ba39c913ac8", "verifiedTopic": "published port inspection; actual HostIp binding verified from local daemon" }
+  ],
+  "registry": {
+    "command": "npm view @nestjs/testing@12.5.1 version engines peerDependencies --json",
+    "version": "12.5.1",
+    "peerDependencies": { "@nestjs/core": "^12.0.0", "@nestjs/common": "^12.0.0", "@nestjs/microservices": "^12.0.0", "@nestjs/platform-express": "^12.0.0" },
+    "scope": "test-only disposable generated project; not added to the approved recipe/lockfile"
+  },
+  "retrievalLimitations": [
+    "Generic web extractor is unavailable on this backend; direct HTTPS retrieval succeeded for the listed sources.",
+    "Nest validation HTML returned a shell without ValidationPipe content; an attempted official raw Markdown path returned HTTP 404. No validation-document-content claim is made. Registered configuration and real pinned-release HTTP validation tests establish behavior."
+  ]
+}

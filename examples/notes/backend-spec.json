@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "mode": "create",
+  "targetRoot": "/srv/backend-automation/positive-notes",
+  "stack": {
+    "framework": "nestjs",
+    "language": "typescript",
+    "packageManager": "npm",
+    "orm": "prisma",
+    "database": "postgresql",
+    "api": "rest"
+  },
+  "runtime": {
+    "node": "^26.0.0",
+    "npm": "^12.0.0"
+  },
+  "resources": [
+    {
+      "name": "Note",
+      "route": "notes",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "required": true,
+          "unique": true
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "required": true,
+          "unique": false,
+          "validation": {
+            "minLength": 1,
+            "maxLength": 100
+          }
+        },
+        {
+          "name": "content",
+          "type": "string",
+          "required": false,
+          "unique": false,
+          "validation": {
+            "minLength": 0,
+            "maxLength": 1000
+          }
+        },
+        {
+          "name": "ownerId",
+          "type": "uuid",
+          "required": true,
+          "unique": false
+        }
+      ],
+      "primaryKey": "id",
+      "ownerField": "ownerId",
+      "permissions": [
+        {
+          "operation": "create",
+          "access": "authenticated",
+          "roles": [
+            "user"
+          ],
+          "ownerOnly": true,
+          "adminOverride": []
+        },
+        {
+          "operation": "read",
+          "access": "authenticated",
+          "roles": [
+            "user"
+          ],
+          "ownerOnly": true,
+          "adminOverride": []
+        },
+        {
+          "operation": "list",
+          "access": "authenticated",
+          "roles": [
+            "user"
+          ],
+          "ownerOnly": true,
+          "adminOverride": []
+        },
+        {
+          "operation": "update",
+          "access": "authenticated",
+          "roles": [
+            "user"
+          ],
+          "ownerOnly": true,
+          "adminOverride": []
+        },
+        {
+          "operation": "delete",
+          "access": "authenticated",
+          "roles": [
+            "user"
+          ],
+          "ownerOnly": true,
+          "adminOverride": []
+        }
+      ],
+      "kind": "business",
+      "operations": [
+        {
+          "operation": "create",
+          "enabled": true,
+          "inputFields": [
+            "title",
+            "content"
+          ],
+          "outputFields": [
+            "id",
+            "title",
+            "content"
+          ]
+        },
+        {
+          "operation": "read",
+          "enabled": true,
+          "inputFields": [],
+          "outputFields": [
+            "id",
+            "title",
+            "content"
+          ]
+        },
+        {
+          "operation": "list",
+          "enabled": true,
+          "inputFields": [],
+          "outputFields": [
+            "id",
+            "title",
+            "content"
+          ]
+        },
+        {
+          "operation": "update",
+          "enabled": true,
+          "inputFields": [
+            "title",
+            "content"
+          ],
+          "outputFields": [
+            "id",
+            "title",
+            "content"
+          ]
+        },
+        {
+          "operation": "delete",
+          "enabled": true,
+          "inputFields": [],
+          "outputFields": []
+        }
+      ],
+      "filters": [],
+      "sorts": [],
+      "checks": []
+    },
+    {
+      "name": "User",
+      "route": "users",
+      "primaryKey": "id",
+      "ownerField": "id",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "required": true,
+          "unique": true
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "required": true,
+          "unique": true
+        },
+        {
+          "name": "passwordHash",
+          "type": "string",
+          "required": true,
+          "unique": false
+        },
+        {
+          "name": "role",
+          "type": "string",
+          "required": true,
+          "unique": false
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "required": true,
+          "unique": false
+        }
+      ],
+      "permissions": [],
+      "kind": "internal-auth",
+      "operations": [],
+      "filters": [],
+      "sorts": [],
+      "checks": []
+    },
+    {
+      "name": "Session",
+      "route": "sessions",
+      "primaryKey": "id",
+      "ownerField": "userId",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "required": true,
+          "unique": true
+        },
+        {
+          "name": "userId",
+          "type": "uuid",
+          "required": true,
+          "unique": false
+        },
+        {
+          "name": "familyId",
+          "type": "uuid",
+          "required": true,
+          "unique": false
+        },
+        {
+          "name": "tokenHash",
+          "type": "string",
+          "required": true,
+          "unique": true
+        },
+        {
+          "name": "createdAt",
+          "type": "datetime",
+          "required": true,
+          "unique": false
+        },
+        {
+          "name": "expiresAt",
+          "type": "datetime",
+          "required": true,
+          "unique": false
+        },
+        {
+          "name": "rotatedAt",
+          "type": "datetime",
+          "required": false,
+          "unique": false
+        },
+        {
+          "name": "revokedAt",
+          "type": "datetime",
+          "required": false,
+          "unique": false
+        }
+      ],
+      "permissions": [],
+      "kind": "internal-auth",
+      "operations": [],
+      "filters": [],
+      "sorts": [],
+      "checks": []
+    }
+  ],
+  "relationships": [
+    {
+      "fromResource": "Note",
+      "fromField": "ownerId",
+      "toResource": "User",
+      "toField": "id",
+      "onDelete": "restrict"
+    },
+    {
+      "fromResource": "Session",
+      "fromField": "userId",
+      "toResource": "User",
+      "toField": "id",
+      "onDelete": "restrict"
+    }
+  ],
+  "api": {
+    "prefix": "api",
+    "version": "v1",
+    "validation": "reject-unknown",
+    "pagination": {
+      "defaultLimit": 20,
+      "maxLimit": 100
+    },
+    "cors": {
+      "allowedOrigins": [
+        "http://localhost:3000"
+      ]
+    }
+  },
+  "auth": {
+    "strategy": "jwt",
+    "roles": [
+      "user",
+      "admin"
+    ],
+    "registrationRole": "user",
+    "flows": [
+      "register",
+      "login",
+      "refresh",
+      "logout",
+      "me",
+      "change-password"
+    ],
+    "passwordHash": "argon2id",
+    "persistence": "user-session-v1",
+    "passwordPolicy": {
+      "minLength": 12,
+      "maxLength": 128,
+      "memoryKiB": 19456,
+      "iterations": 2,
+      "parallelism": 1
+    },
+    "throttle": {
+      "limit": 20,
+      "windowSeconds": 60,
+      "scope": "process-ip"
+    },
+    "adminBootstrap": "local-tty-create-only",
+    "revokeOnPasswordChange": "all-sessions",
+    "revokeOnDisable": "all-sessions",
+    "accessToken": {
+      "transport": "bearer",
+      "algorithm": "HS256",
+      "lifetimeSeconds": 900,
+      "issuer": "notes-api",
+      "audience": "notes-client"
+    },
+    "refreshToken": {
+      "transport": "auth-body",
+      "digest": "hmac-sha256",
+      "expiry": "absolute-family",
+      "reuse": "revoke-family-including-concurrent-winner",
+      "lifetimeSeconds": 604800,
+      "rotate": true,
+      "revokeOnLogout": true
+    },
+    "client": "non-browser"
+  },
+  "environment": {
+    "databaseUrl": "DATABASE_URL",
+    "accessTokenSecret": "JWT_ACCESS_SECRET",
+    "refreshTokenSecret": "JWT_REFRESH_SECRET"
+  },
+  "dependencySelection": {
+    "strategy": "recipe-compatible",
+    "allowUpgrade": false,
+    "recipeId": "nestjs12-prisma7-pg-jwt-v1",
+    "packages": [
+      {
+        "name": "@nestjs/common",
+        "version": "12.5.1"
+      },
+      {
+        "name": "@nestjs/core",
+        "version": "12.5.1"
+      },
+      {
+        "name": "@nestjs/platform-express",
+        "version": "12.5.1"
+      },
+      {
+        "name": "@nestjs/jwt",
+        "version": "12.0.5"
+      },
+      {
+        "name": "prisma",
+        "version": "7.10.1"
+      },
+      {
+        "name": "@prisma/client",
+        "version": "7.10.1"
+      },
+      {
+        "name": "@prisma/adapter-pg",
+        "version": "7.10.1"
+      },
+      {
+        "name": "pg",
+        "version": "8.23.1"
+      },
+      {
+        "name": "reflect-metadata",
+        "version": "0.2.2"
+      },
+      {
+        "name": "rxjs",
+        "version": "7.8.2"
+      },
+      {
+        "name": "argon2",
+        "version": "0.45.2"
+      },
+      {
+        "name": "class-validator",
+        "version": "0.15.1"
+      },
+      {
+        "name": "class-transformer",
+        "version": "0.5.1"
+      },
+      {
+        "name": "typescript",
+        "version": "6.0.3"
+      },
+      {
+        "name": "npm",
+        "version": "12.2.2"
+      },
+      {
+        "name": "@types/node",
+        "version": "26.6.6"
+      }
+    ]
+  },
+  "database": {
+    "environment": "disposable",
+    "schema": "public",
+    "allowReset": false,
+    "allowDataDrop": false,
+    "allowDestructiveSeed": false,
+    "allowForcedReconciliation": false
+  },
+  "invariants": [
+    "authenticated-resources",
+    "owner-is-subject",
+    "no-secret-values"
+  ],
+  "acceptanceChecks": [
+    {
+      "id": "spec-valid",
+      "required": true
+    },
+    {
+      "id": "build",
+      "required": true
+    },
+    {
+      "id": "auth-session",
+      "required": true
+    },
+    {
+      "id": "resource-ownership",
+      "required": true
+    }
+  ]
+}

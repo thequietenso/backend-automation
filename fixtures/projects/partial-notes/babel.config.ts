@@ -1,0 +1,1 @@
+throw new Error('SYNTHETIC_PRIVATE_PLUGIN');

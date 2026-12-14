@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a nonsensitive CLI or documentation problem.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not post security vulnerabilities here. Read SECURITY.md. Never attach .env, tokens, DB URLs, private specs, snapshots or raw logs. Use synthetic data only."
+  - type: input
+    id: versions
+    attributes:
+      label: CLI, Linux, Node and npm versions
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal synthetic reproduction
+      description: Sanitized command shape and expected versus actual result; omit private paths and values.
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Scope and cleanup
+      description: Which read-only or approval gate was reached? Did owned temporary cleanup finish? Do not include container credentials or raw reports.

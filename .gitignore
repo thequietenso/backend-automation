@@ -1,0 +1,12 @@
+.worktrees/
+.superpowers/
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+artifacts/
+.backend-kit/
+.acceptance/
+*.log

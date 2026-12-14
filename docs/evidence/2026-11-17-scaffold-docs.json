@@ -1,0 +1,37 @@
+{
+  "retrievedBeforeInstall": true,
+  "retrievalMethod": "Direct HTTPS GET after extraction backend reported search-only; raw HTML retained in local task workspace",
+  "documents": [
+    {
+      "url": "https://docs.nestjs.com/migration-guide",
+      "status": 200,
+      "sha256": "4b6032f922f6a21b75b04fb8dd554d485f6f6ab7d8836c0a564f62e9d3027cde",
+      "retrievedAt": "2026-11-17T20:35:34.211613+00:00"
+    },
+    {
+      "url": "https://www.prisma.io/docs/guides/upgrade-prisma-orm/v7",
+      "status": 200,
+      "sha256": "e3c3b983ce97b89859c71754a199cd46cb832a36b5089f3d628643acbd01ca23",
+      "retrievedAt": "2026-11-17T20:35:35.375265+00:00"
+    },
+    {
+      "url": "https://www.prisma.io/docs/orm/prisma-schema/overview/generators",
+      "status": 200,
+      "sha256": "f73d0bc8bb6c085f7e7ce188a3624665efd29585cdbfc0f17d4c07cf39910b01",
+      "retrievedAt": "2026-11-17T20:35:36.539222+00:00"
+    },
+    {
+      "url": "https://docs.nestjs.com/first-steps",
+      "status": 200,
+      "sha256": "6c61bf0f243d6446c635160f0fdd799c0b54d6f5fe645f4e7c8603800907c627",
+      "retrievedAt": "2026-11-17T20:35:38.161820+00:00"
+    }
+  ],
+  "implementationChoices": [
+    "Nest 12 ESM and TypeScript 6; retain explicitly selected Express adapter, no unselected new platform packages",
+    "Prisma 7 prisma-client TypeScript generator with explicit output, esm and js import extension, compiled by NodeNext tsc",
+    "Prisma config uses optional process.env datasource for credential-free generation; no fallback URL",
+    "PrismaPg config-object adapter, no obsolete client-js advice or extra pg Pool wrapper",
+    "No new Nest CLI, dotenv, tsx, ts-node, test-runner or pg type packages; Node built-ins provide tests/env loading"
+  ]
+}

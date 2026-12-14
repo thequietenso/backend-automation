@@ -1,0 +1,1160 @@
+{
+  "kind": "live-official-registry-snapshot-not-integration-acceptance",
+  "recordedAt": "2026-11-17T19:28:11.748Z",
+  "cliVerification": [
+    {
+      "command": "node dist/cli.js dependencies check --spec fixtures/specs/notes.json",
+      "decidedAt": "2026-11-17T19:34:28.809Z",
+      "exitCode": 1,
+      "status": "unavailable",
+      "metadataCompatible": false,
+      "packageCount": 14,
+      "reasons": ["Fresh official registry evidence unavailable: prisma"]
+    },
+    {
+      "command": "node dist/cli.js dependencies check --spec fixtures/specs/notes.json --offline",
+      "decidedAt": "2026-11-17T19:34:29.347Z",
+      "exitCode": 1,
+      "status": "unavailable",
+      "metadataCompatible": false,
+      "packageCount": 0,
+      "reasons": ["Offline: no registry refresh or cached compatibility claim is permitted"]
+    },
+    {
+      "command": "node dist/cli.js dependencies check --spec fixtures/specs/notes.json",
+      "decidedAt": "2026-11-17T19:35:06.672Z",
+      "exitCode": 1,
+      "status": "blocked",
+      "metadataCompatible": true,
+      "packageCount": 15,
+      "reasons": ["Metadata-compatible candidate only; integration-tested recipe support is pending"]
+    }
+  ],
+  "documents": [
+    {
+      "index": 3,
+      "url": "https://www.prisma.io/docs/guides/upgrade-prisma-orm/v7",
+      "finalUrl": "https://www.prisma.io/docs/guides/upgrade-prisma-orm/v7",
+      "status": 200,
+      "fetchedAt": "2026-11-17T19:20:49.906Z",
+      "sha256": "e3c3b983ce97b89859c71754a199cd46cb832a36b5089f3d628643acbd01ca23",
+      "bytes": 663176
+    },
+    {
+      "index": 5,
+      "url": "https://node-postgres.com/",
+      "finalUrl": "https://node-postgres.com/",
+      "status": 200,
+      "fetchedAt": "2026-11-17T19:20:50.063Z",
+      "sha256": "bf48f0821f6b1a8ff4ad4da1ae1eaea327004b9a2f9859acb63a683ccb2718ff",
+      "bytes": 53973
+    },
+    {
+      "index": 6,
+      "url": "https://raw.githubusercontent.com/ranisalt/node-argon2/master/README.md",
+      "finalUrl": "https://raw.githubusercontent.com/ranisalt/node-argon2/master/README.md",
+      "status": 200,
+      "fetchedAt": "2026-11-17T19:20:50.083Z",
+      "sha256": "d336d4de9710ffff2477e72a64fb89c305211f2e2812e888c5e47bf84713cadb",
+      "bytes": 9693
+    },
+    {
+      "index": 0,
+      "url": "https://docs.nestjs.com/migration-guide",
+      "finalUrl": "https://docs.nestjs.com/migration-guide",
+      "status": 200,
+      "fetchedAt": "2026-11-17T19:20:50.565Z",
+      "sha256": "0aab1167faffcae6fe82dba53587362c5b001a7109cf26f951633c6ab0d16e2a",
+      "bytes": 255632
+    },
+    {
+      "index": 2,
+      "url": "https://raw.githubusercontent.com/nestjs/jwt/master/README.md",
+      "finalUrl": "https://raw.githubusercontent.com/nestjs/jwt/master/README.md",
+      "status": 200,
+      "fetchedAt": "2026-11-17T19:20:50.568Z",
+      "sha256": "b125001d91628b62632c275303c35af7f843679cd147beda0904504debc8aeed",
+      "bytes": 8841
+    },
+    {
+      "index": 1,
+      "url": "https://docs.nestjs.com/security/authentication",
+      "finalUrl": "https://docs.nestjs.com/security/authentication",
+      "status": 200,
+      "fetchedAt": "2026-11-17T19:20:50.836Z",
+      "sha256": "33a05e21505c109dc38f9dafb499fe5116c45a8414d9f255a9d175903c80e1da",
+      "bytes": 1041644
+    },
+    {
+      "index": 4,
+      "url": "https://www.prisma.io/docs/orm/v7/core-concepts/supported-databases/database-drivers",
+      "finalUrl": "https://www.prisma.io/docs/orm/v7/core-concepts/supported-databases/database-drivers",
+      "status": 200,
+      "fetchedAt": "2026-11-17T19:20:50.854Z",
+      "sha256": "97200cf785d510d16bef662b66b2e6aab652c60a9a16c343efa70e03425017c6",
+      "bytes": 477600
+    },
+    {
+      "index": 8,
+      "url": "https://raw.githubusercontent.com/npm/node-semver/main/README.md",
+      "finalUrl": "https://raw.githubusercontent.com/npm/node-semver/main/README.md",
+      "status": 200,
+      "fetchedAt": "2026-11-17T19:20:51.081Z",
+      "sha256": "f1a789dcec285150be24db2ea04dd3175031554fa9834ec92fab83fb5e025a57",
+      "bytes": 25669
+    },
+    {
+      "index": 7,
+      "url": "https://raw.githubusercontent.com/nodejs/Release/main/README.md",
+      "finalUrl": "https://raw.githubusercontent.com/nodejs/Release/main/README.md",
+      "status": 200,
+      "fetchedAt": "2026-11-17T19:20:52.277Z",
+      "sha256": "058fc3e24cda4fdfca43cd84fcaf759598a5c5fe9233ded5fd0e1f6b9931fbfb",
+      "bytes": 15995
+    }
+  ],
+  "registry": [
+    {
+      "packageName": "@nestjs/common",
+      "source": "https://registry.npmjs.org/%40nestjs%2Fcommon",
+      "fetchedAt": "2026-11-17T19:28:03.512Z",
+      "status": "available",
+      "distTags": {
+        "rc": "6.0.0-rc.1",
+        "beta": "9.3.0-beta.3",
+        "old": "10.4.19",
+        "next": "12.0.0-alpha.7",
+        "latest": "12.5.1",
+        "legacy": "11.2.10"
+      },
+      "versions": [
+        {
+          "version": "12.5.1",
+          "engines": {},
+          "peerDependencies": {
+            "rxjs": "^7.1.0",
+            "class-validator": ">=0.13.2",
+            "reflect-metadata": "^0.1.12 || ^0.2.0",
+            "class-transformer": ">=0.4.1"
+          },
+          "dependencies": {
+            "uid": "2.0.2",
+            "tslib": "2.9.1",
+            "iterare": "1.2.1",
+            "load-esm": "1.0.3",
+            "file-type": "22.3.0",
+            "@standard-schema/spec": "1.1.0"
+          },
+          "optionalPeers": [
+            "class-validator",
+            "class-transformer"
+          ],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "12.5.1",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "@nestjs/core",
+      "source": "https://registry.npmjs.org/%40nestjs%2Fcore",
+      "fetchedAt": "2026-11-17T19:28:03.494Z",
+      "status": "available",
+      "distTags": {
+        "rc": "6.0.0-rc.1",
+        "beta": "9.3.0-beta.3",
+        "old": "10.4.19",
+        "next": "12.0.0-alpha.7",
+        "latest": "12.5.1",
+        "legacy": "11.2.10"
+      },
+      "versions": [
+        {
+          "version": "12.5.1",
+          "engines": {
+            "node": ">= 20"
+          },
+          "peerDependencies": {
+            "rxjs": "^7.1.0",
+            "@nestjs/common": "^12.0.0",
+            "reflect-metadata": "^0.1.12 || ^0.2.0",
+            "@nestjs/websockets": "^12.0.0",
+            "@nestjs/microservices": "^12.0.0",
+            "@nestjs/platform-express": "^12.0.0"
+          },
+          "dependencies": {
+            "uid": "2.0.2",
+            "tslib": "2.9.1",
+            "iterare": "1.2.1",
+            "path-to-regexp": "8.4.2",
+            "fast-safe-stringify": "2.1.1"
+          },
+          "optionalPeers": [
+            "@nestjs/websockets",
+            "@nestjs/microservices",
+            "@nestjs/platform-express"
+          ],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "12.5.1",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "@nestjs/platform-express",
+      "source": "https://registry.npmjs.org/%40nestjs%2Fplatform-express",
+      "fetchedAt": "2026-11-17T19:28:03.472Z",
+      "status": "available",
+      "distTags": {
+        "rc": "6.0.0-rc.1",
+        "beta": "9.3.0-beta.3",
+        "old": "10.4.19",
+        "next": "12.0.0-alpha.7",
+        "latest": "12.5.1",
+        "legacy": "11.2.10"
+      },
+      "versions": [
+        {
+          "version": "12.5.1",
+          "engines": {},
+          "peerDependencies": {
+            "rxjs": "^7.1.0",
+            "@nestjs/core": "^12.0.0",
+            "@nestjs/common": "^12.0.0"
+          },
+          "dependencies": {
+            "cors": "2.8.6",
+            "tslib": "2.9.1",
+            "multer": "2.5.0",
+            "express": "5.3.0",
+            "path-to-regexp": "8.4.2"
+          },
+          "optionalPeers": [],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "12.5.1",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "@nestjs/jwt",
+      "source": "https://registry.npmjs.org/%40nestjs%2Fjwt",
+      "fetchedAt": "2026-11-17T19:28:02.822Z",
+      "status": "available",
+      "distTags": {
+        "latest": "12.0.5"
+      },
+      "versions": [
+        {
+          "version": "12.0.5",
+          "engines": {},
+          "peerDependencies": {
+            "@nestjs/common": "^8.0.0 || ^9.0.0 || ^10.0.0 || ^11.0.0 || ^12.0.0"
+          },
+          "dependencies": {
+            "jsonwebtoken": "9.0.3",
+            "@types/jsonwebtoken": "9.0.10"
+          },
+          "optionalPeers": [],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "12.0.5",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "prisma",
+      "source": "https://registry.npmjs.org/prisma",
+      "fetchedAt": "2026-11-17T19:28:09.133Z",
+      "status": "available",
+      "distTags": {
+        "turso": "5.4.0-dev.61",
+        "early-access": "5.12.0-dev.21",
+        "typed-sql": "5.19.0-integration-feat-typed-sql.14",
+        "patch-dev": "7.9.1-dev.1",
+        "integration": "7.10.0-integration-fix-prisma-publish-token.1",
+        "next": "8.0.0-rc.10",
+        "prev": "7.10.1",
+        "dev": "8.0.0-rc.34-dev.189",
+        "latest": "8.0.0-rc.34"
+      },
+      "versions": [
+        {
+          "version": "7.10.1",
+          "engines": {
+            "node": "^20.19 || ^22.12 || >=24.0"
+          },
+          "peerDependencies": {
+            "typescript": ">=5.4.0",
+            "better-sqlite3": ">=9.0.0"
+          },
+          "dependencies": {
+            "mysql2": "3.24.4",
+            "postgres": "3.4.7",
+            "@prisma/dev": "0.24.17",
+            "@prisma/config": "7.10.1",
+            "@prisma/engines": "7.10.1",
+            "@prisma/studio-core": "0.33.0"
+          },
+          "optionalPeers": [
+            "typescript",
+            "better-sqlite3"
+          ],
+          "deprecated": false
+        },
+        {
+          "version": "8.0.0-rc.34",
+          "engines": {
+            "node": "^22.18.0 || ^24.11.0 || >=26.0.0"
+          },
+          "peerDependencies": {},
+          "dependencies": {
+            "open": "^11.0.0",
+            "execa": "^9.6.1",
+            "dotenv": "^17.4.2",
+            "cross-spawn": "^7.0.6",
+            "better-result": "^2.9.2",
+            "@manypkg/tools": "^2.1.2",
+            "@prisma/cli-engine": "0.10.0",
+            "@prisma/compute-sdk": "0.43.0",
+            "@prisma/composer-cli": "0.39.0",
+            "@vercel/detect-agent": "^1.2.3",
+            "@prisma/orm-toolchain": "8.0.0-rc.24",
+            "@prisma/management-api-sdk": "1.80.0"
+          },
+          "optionalPeers": [],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "7.10.1",
+      "latestIsPrerelease": true
+    },
+    {
+      "packageName": "@prisma/client",
+      "source": "https://registry.npmjs.org/%40prisma%2Fclient",
+      "fetchedAt": "2026-11-17T19:28:11.572Z",
+      "status": "available",
+      "distTags": {
+        "turso": "5.4.0-dev.61",
+        "early-access": "5.12.0-dev.21",
+        "typed-sql": "5.19.0-integration-feat-typed-sql.14",
+        "prev": "6.19.3",
+        "patch-dev": "7.9.1-dev.1",
+        "integration": "7.10.0-integration-fix-prisma-publish-token.1",
+        "latest": "7.10.1",
+        "dev": "8.1.0-dev.12"
+      },
+      "versions": [
+        {
+          "version": "7.10.1",
+          "engines": {
+            "node": "^20.19 || ^22.12 || >=24.0"
+          },
+          "peerDependencies": {
+            "prisma": "*",
+            "typescript": ">=5.4.0"
+          },
+          "dependencies": {
+            "@prisma/client-runtime-utils": "7.10.1"
+          },
+          "optionalPeers": [
+            "prisma",
+            "typescript"
+          ],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "7.10.1",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "@prisma/adapter-pg",
+      "source": "https://registry.npmjs.org/%40prisma%2Fadapter-pg",
+      "fetchedAt": "2026-11-17T19:28:04.325Z",
+      "status": "available",
+      "distTags": {
+        "early-access": "5.11.0",
+        "prev": "6.19.3",
+        "patch-dev": "7.9.1-dev.1",
+        "integration": "7.10.0-integration-fix-prisma-publish-token.1",
+        "latest": "7.10.1",
+        "dev": "8.1.0-dev.12"
+      },
+      "versions": [
+        {
+          "version": "7.10.1",
+          "engines": {},
+          "peerDependencies": {},
+          "dependencies": {
+            "pg": "^8.16.3",
+            "@types/pg": "^8.16.0",
+            "postgres-array": "3.0.4",
+            "@prisma/driver-adapter-utils": "7.10.1"
+          },
+          "optionalPeers": [],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "7.10.1",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "pg",
+      "source": "https://registry.npmjs.org/pg",
+      "fetchedAt": "2026-11-17T19:28:02.976Z",
+      "status": "available",
+      "distTags": {
+        "beta": "8.14.2-alpha.1",
+        "latest": "8.23.1"
+      },
+      "versions": [
+        {
+          "version": "8.23.1",
+          "engines": {
+            "node": ">= 16.0.0"
+          },
+          "peerDependencies": {
+            "pg-native": ">=3.0.1"
+          },
+          "dependencies": {
+            "pgpass": "1.0.5",
+            "pg-pool": "^3.14.0",
+            "pg-types": "2.2.0",
+            "pg-protocol": "^1.16.1",
+            "pg-cloudflare": "^1.4.1",
+            "pg-connection-string": "^2.14.1"
+          },
+          "optionalPeers": [
+            "pg-native"
+          ],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "8.23.1",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "reflect-metadata",
+      "source": "https://registry.npmjs.org/reflect-metadata",
+      "fetchedAt": "2026-11-17T19:28:02.817Z",
+      "status": "available",
+      "distTags": {
+        "latest": "0.2.2",
+        "next": "0.2.0-pre.0"
+      },
+      "versions": [
+        {
+          "version": "0.2.2",
+          "engines": {},
+          "peerDependencies": {},
+          "dependencies": {},
+          "optionalPeers": [],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "0.2.2",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "rxjs",
+      "source": "https://registry.npmjs.org/rxjs",
+      "fetchedAt": "2026-11-17T19:28:02.956Z",
+      "status": "available",
+      "distTags": {
+        "forward-compat": "5.6.0-forward-compat.5",
+        "latest": "7.8.2",
+        "next": "9.0.0-beta.1"
+      },
+      "versions": [
+        {
+          "version": "7.8.2",
+          "engines": {},
+          "peerDependencies": {},
+          "dependencies": {
+            "tslib": "^2.1.0"
+          },
+          "optionalPeers": [],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "7.8.2",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "argon2",
+      "source": "https://registry.npmjs.org/argon2",
+      "fetchedAt": "2026-11-17T19:28:02.835Z",
+      "status": "available",
+      "distTags": {
+        "true": "0.40.2",
+        "next": "1.0.0-alpha.1",
+        "latest": "0.45.2"
+      },
+      "versions": [
+        {
+          "version": "0.45.2",
+          "engines": {
+            "node": ">=16.17.0"
+          },
+          "peerDependencies": {},
+          "dependencies": {
+            "cross-env": "^10.1.0",
+            "@phc/format": "^1.0.0",
+            "node-addon-api": "^8.9.2",
+            "node-gyp-build": "^4.8.4"
+          },
+          "optionalPeers": [],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "0.45.2",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "class-validator",
+      "source": "https://registry.npmjs.org/class-validator",
+      "fetchedAt": "2026-11-17T19:28:03.322Z",
+      "status": "available",
+      "distTags": {
+        "stable": "0.11.1",
+        "rc": "0.12.0-rc.0",
+        "tree-shaking": "0.12.0-refactor.5",
+        "latest": "0.15.1"
+      },
+      "versions": [
+        {
+          "version": "0.15.1",
+          "engines": {},
+          "peerDependencies": {},
+          "dependencies": {
+            "@types/validator": "^13.15.3",
+            "libphonenumber-js": "^1.11.1",
+            "validator": "^13.15.22"
+          },
+          "optionalPeers": [],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "0.15.1",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "class-transformer",
+      "source": "https://registry.npmjs.org/class-transformer",
+      "fetchedAt": "2026-11-17T19:28:03.024Z",
+      "status": "available",
+      "distTags": {
+        "latest": "0.5.1"
+      },
+      "versions": [
+        {
+          "version": "0.5.1",
+          "engines": {},
+          "peerDependencies": {},
+          "dependencies": {},
+          "optionalPeers": [],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "0.5.1",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "typescript",
+      "source": "https://registry.npmjs.org/typescript",
+      "fetchedAt": "2026-11-17T19:28:05.674Z",
+      "status": "available",
+      "distTags": {
+        "dev": "3.9.4",
+        "tag-for-publishing-older-releases": "4.1.6",
+        "insiders": "4.6.2-insiders.20220225",
+        "rc": "7.0.1-rc",
+        "latest": "7.0.2",
+        "beta": "7.1.0-beta",
+        "next": "7.1.0-dev.20261117.1"
+      },
+      "versions": [
+        {
+          "version": "6.0.3",
+          "engines": {
+            "node": ">=14.17"
+          },
+          "peerDependencies": {},
+          "dependencies": {},
+          "optionalPeers": [],
+          "deprecated": false
+        },
+        {
+          "version": "7.0.2",
+          "engines": {
+            "node": ">=16.20.0"
+          },
+          "peerDependencies": {},
+          "dependencies": {
+            "@typescript/typescript-aix-ppc64": "7.0.2",
+            "@typescript/typescript-linux-arm": "7.0.2",
+            "@typescript/typescript-linux-x64": "7.0.2",
+            "@typescript/typescript-sunos-x64": "7.0.2",
+            "@typescript/typescript-win32-x64": "7.0.2",
+            "@typescript/typescript-darwin-x64": "7.0.2",
+            "@typescript/typescript-netbsd-x64": "7.0.2",
+            "@typescript/typescript-freebsd-x64": "7.0.2",
+            "@typescript/typescript-linux-arm64": "7.0.2",
+            "@typescript/typescript-linux-ppc64": "7.0.2",
+            "@typescript/typescript-linux-s390x": "7.0.2",
+            "@typescript/typescript-openbsd-x64": "7.0.2",
+            "@typescript/typescript-win32-arm64": "7.0.2",
+            "@typescript/typescript-darwin-arm64": "7.0.2",
+            "@typescript/typescript-netbsd-arm64": "7.0.2",
+            "@typescript/typescript-freebsd-arm64": "7.0.2",
+            "@typescript/typescript-linux-loong64": "7.0.2",
+            "@typescript/typescript-linux-riscv64": "7.0.2",
+            "@typescript/typescript-openbsd-arm64": "7.0.2",
+            "@typescript/typescript-linux-mips64el": "7.0.2"
+          },
+          "optionalPeers": [],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "7.0.2",
+      "latestIsPrerelease": false
+    },
+    {
+      "packageName": "npm",
+      "source": "https://registry.npmjs.org/npm",
+      "fetchedAt": "2026-11-17T19:28:03.707Z",
+      "status": "available",
+      "distTags": {
+        "latest-1": "1.4.29",
+        "latest-3": "3.10.10",
+        "next-3": "3.10.10",
+        "latest-2": "2.15.12",
+        "next-2": "2.15.12",
+        "next-4": "4.6.1",
+        "latest-4": "4.6.1",
+        "next-5": "5.10.0",
+        "latest-5": "5.10.0",
+        "next-7": "7.24.2",
+        "latest-7": "7.24.2",
+        "v6.14-next": "6.14.18",
+        "latest-6": "6.14.18",
+        "next-6": "6.14.18",
+        "next-8": "8.19.4",
+        "next-9": "9.9.4",
+        "latest": "12.2.2",
+        "next-10": "10.9.10",
+        "next-11": "11.21.2",
+        "next-12": "12.2.2"
+      },
+      "versions": [
+        {
+          "version": "12.2.2",
+          "engines": {
+            "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+          },
+          "peerDependencies": {},
+          "dependencies": {
+            "ms": "^2.1.2",
+            "ini": "^7.0.0",
+            "tar": "^7.5.22",
+            "diff": "^8.0.2",
+            "glob": "^13.0.6",
+            "nopt": "^10.0.1",
+            "read": "^6.0.0",
+            "ssri": "^14.0.0",
+            "archy": "~1.0.0",
+            "chalk": "^5.6.2",
+            "p-map": "^7.0.4",
+            "which": "^7.0.0",
+            "abbrev": "^5.0.0",
+            "pacote": "^22.0.1",
+            "semver": "^7.8.6",
+            "cacache": "^21.0.1",
+            "ci-info": "^4.4.0",
+            "is-cidr": "^7.0.0",
+            "minipass": "^7.1.3",
+            "node-gyp": "^13.0.0",
+            "proc-log": "^7.0.0",
+            "bin-links": "^7.0.1",
+            "libnpmorg": "^9.0.0",
+            "minimatch": "^10.2.5",
+            "treeverse": "^3.0.0",
+            "@npmcli/fs": "^6.0.0",
+            "libnpmdiff": "^9.0.4",
+            "libnpmexec": "^11.0.5",
+            "libnpmfund": "^8.0.4",
+            "libnpmpack": "^10.0.4",
+            "libnpmteam": "^9.0.0",
+            "text-table": "~0.2.0",
+            "@npmcli/git": "^8.0.0",
+            "fs-minipass": "^3.0.3",
+            "graceful-fs": "^4.2.11",
+            "npm-profile": "^13.0.1",
+            "libnpmaccess": "^11.0.0",
+            "libnpmsearch": "^10.0.0",
+            "@sigstore/tuf": "^5.0.0",
+            "libnpmpublish": "^12.0.1",
+            "libnpmversion": "^9.0.0",
+            "@npmcli/config": "^11.2.0",
+            "@npmcli/redact": "^5.0.0",
+            "supports-color": "^10.2.2",
+            "hosted-git-info": "^10.1.1",
+            "npm-package-arg": "^14.0.0",
+            "qrcode-terminal": "^0.12.0",
+            "@npmcli/arborist": "^10.0.4",
+            "npm-audit-report": "^8.0.0",
+            "init-package-json": "^9.0.0",
+            "make-fetch-happen": "^16.0.1",
+            "minipass-pipeline": "^1.2.4",
+            "npm-pick-manifest": "^12.0.0",
+            "npm-user-validate": "^5.0.0",
+            "@npmcli/run-script": "^11.0.0",
+            "npm-install-checks": "^9.0.0",
+            "npm-registry-fetch": "^20.0.1",
+            "tiny-relative-date": "^2.0.2",
+            "fastest-levenshtein": "^1.0.16",
+            "parse-conflict-json": "^6.0.0",
+            "@npmcli/package-json": "^8.0.0",
+            "@npmcli/promise-spawn": "^10.0.1",
+            "spdx-expression-parse": "^4.0.0",
+            "@npmcli/map-workspaces": "^6.0.0",
+            "validate-npm-package-name": "^8.0.0",
+            "@npmcli/metavuln-calculator": "^10.0.0",
+            "@isaacs/string-locale-compare": "^1.1.0",
+            "json-parse-even-better-errors": "^6.0.0"
+          },
+          "optionalPeers": [],
+          "deprecated": false
+        }
+      ],
+      "newestStable": "12.2.2",
+      "latestIsPrerelease": false
+    }
+  ],
+  "decision": {
+    "status": "blocked",
+    "metadataCompatible": true,
+    "integrationStatus": "pending",
+    "specDigest": "3cd132e896dd9b02969e02422c0736e1cf3c810f82a7f708e4c2c159c81f91a6",
+    "recipeId": "nestjs12-prisma7-pg-jwt-v1",
+    "decidedAt": "2026-11-17T19:28:11.573Z",
+    "runtime": {
+      "node": "^26.0.0",
+      "npm": "^12.0.0"
+    },
+    "packages": [
+      {
+        "version": "12.5.1",
+        "engines": {},
+        "peerDependencies": {
+          "rxjs": "^7.1.0",
+          "class-validator": ">=0.13.2",
+          "reflect-metadata": "^0.1.12 || ^0.2.0",
+          "class-transformer": ">=0.4.1"
+        },
+        "dependencies": {
+          "uid": "2.0.2",
+          "tslib": "2.9.1",
+          "iterare": "1.2.1",
+          "load-esm": "1.0.3",
+          "file-type": "22.3.0",
+          "@standard-schema/spec": "1.1.0"
+        },
+        "optionalPeers": [
+          "class-validator",
+          "class-transformer"
+        ],
+        "deprecated": false,
+        "name": "@nestjs/common",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/%40nestjs%2Fcommon",
+        "fetchedAt": "2026-11-17T19:28:03.512Z"
+      },
+      {
+        "version": "12.5.1",
+        "engines": {
+          "node": ">= 20"
+        },
+        "peerDependencies": {
+          "rxjs": "^7.1.0",
+          "@nestjs/common": "^12.0.0",
+          "reflect-metadata": "^0.1.12 || ^0.2.0",
+          "@nestjs/websockets": "^12.0.0",
+          "@nestjs/microservices": "^12.0.0",
+          "@nestjs/platform-express": "^12.0.0"
+        },
+        "dependencies": {
+          "uid": "2.0.2",
+          "tslib": "2.9.1",
+          "iterare": "1.2.1",
+          "path-to-regexp": "8.4.2",
+          "fast-safe-stringify": "2.1.1"
+        },
+        "optionalPeers": [
+          "@nestjs/websockets",
+          "@nestjs/microservices",
+          "@nestjs/platform-express"
+        ],
+        "deprecated": false,
+        "name": "@nestjs/core",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/%40nestjs%2Fcore",
+        "fetchedAt": "2026-11-17T19:28:03.494Z"
+      },
+      {
+        "version": "12.5.1",
+        "engines": {},
+        "peerDependencies": {
+          "rxjs": "^7.1.0",
+          "@nestjs/core": "^12.0.0",
+          "@nestjs/common": "^12.0.0"
+        },
+        "dependencies": {
+          "cors": "2.8.6",
+          "tslib": "2.9.1",
+          "multer": "2.5.0",
+          "express": "5.3.0",
+          "path-to-regexp": "8.4.2"
+        },
+        "optionalPeers": [],
+        "deprecated": false,
+        "name": "@nestjs/platform-express",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/%40nestjs%2Fplatform-express",
+        "fetchedAt": "2026-11-17T19:28:03.472Z"
+      },
+      {
+        "version": "12.0.5",
+        "engines": {},
+        "peerDependencies": {
+          "@nestjs/common": "^8.0.0 || ^9.0.0 || ^10.0.0 || ^11.0.0 || ^12.0.0"
+        },
+        "dependencies": {
+          "jsonwebtoken": "9.0.3",
+          "@types/jsonwebtoken": "9.0.10"
+        },
+        "optionalPeers": [],
+        "deprecated": false,
+        "name": "@nestjs/jwt",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/%40nestjs%2Fjwt",
+        "fetchedAt": "2026-11-17T19:28:02.822Z"
+      },
+      {
+        "version": "7.10.1",
+        "engines": {
+          "node": "^20.19 || ^22.12 || >=24.0"
+        },
+        "peerDependencies": {
+          "typescript": ">=5.4.0",
+          "better-sqlite3": ">=9.0.0"
+        },
+        "dependencies": {
+          "mysql2": "3.24.4",
+          "postgres": "3.4.7",
+          "@prisma/dev": "0.24.17",
+          "@prisma/config": "7.10.1",
+          "@prisma/engines": "7.10.1",
+          "@prisma/studio-core": "0.33.0"
+        },
+        "optionalPeers": [
+          "typescript",
+          "better-sqlite3"
+        ],
+        "deprecated": false,
+        "name": "prisma",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/prisma",
+        "fetchedAt": "2026-11-17T19:28:09.133Z"
+      },
+      {
+        "version": "7.10.1",
+        "engines": {
+          "node": "^20.19 || ^22.12 || >=24.0"
+        },
+        "peerDependencies": {
+          "prisma": "*",
+          "typescript": ">=5.4.0"
+        },
+        "dependencies": {
+          "@prisma/client-runtime-utils": "7.10.1"
+        },
+        "optionalPeers": [
+          "prisma",
+          "typescript"
+        ],
+        "deprecated": false,
+        "name": "@prisma/client",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/%40prisma%2Fclient",
+        "fetchedAt": "2026-11-17T19:28:11.572Z"
+      },
+      {
+        "version": "7.10.1",
+        "engines": {},
+        "peerDependencies": {},
+        "dependencies": {
+          "pg": "^8.16.3",
+          "@types/pg": "^8.16.0",
+          "postgres-array": "3.0.4",
+          "@prisma/driver-adapter-utils": "7.10.1"
+        },
+        "optionalPeers": [],
+        "deprecated": false,
+        "name": "@prisma/adapter-pg",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/%40prisma%2Fadapter-pg",
+        "fetchedAt": "2026-11-17T19:28:04.325Z"
+      },
+      {
+        "version": "8.23.1",
+        "engines": {
+          "node": ">= 16.0.0"
+        },
+        "peerDependencies": {
+          "pg-native": ">=3.0.1"
+        },
+        "dependencies": {
+          "pgpass": "1.0.5",
+          "pg-pool": "^3.14.0",
+          "pg-types": "2.2.0",
+          "pg-protocol": "^1.16.1",
+          "pg-cloudflare": "^1.4.1",
+          "pg-connection-string": "^2.14.1"
+        },
+        "optionalPeers": [
+          "pg-native"
+        ],
+        "deprecated": false,
+        "name": "pg",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/pg",
+        "fetchedAt": "2026-11-17T19:28:02.976Z"
+      },
+      {
+        "version": "0.2.2",
+        "engines": {},
+        "peerDependencies": {},
+        "dependencies": {},
+        "optionalPeers": [],
+        "deprecated": false,
+        "name": "reflect-metadata",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/reflect-metadata",
+        "fetchedAt": "2026-11-17T19:28:02.817Z"
+      },
+      {
+        "version": "7.8.2",
+        "engines": {},
+        "peerDependencies": {},
+        "dependencies": {
+          "tslib": "^2.1.0"
+        },
+        "optionalPeers": [],
+        "deprecated": false,
+        "name": "rxjs",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/rxjs",
+        "fetchedAt": "2026-11-17T19:28:02.956Z"
+      },
+      {
+        "version": "0.45.2",
+        "engines": {
+          "node": ">=16.17.0"
+        },
+        "peerDependencies": {},
+        "dependencies": {
+          "cross-env": "^10.1.0",
+          "@phc/format": "^1.0.0",
+          "node-addon-api": "^8.9.2",
+          "node-gyp-build": "^4.8.4"
+        },
+        "optionalPeers": [],
+        "deprecated": false,
+        "name": "argon2",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/argon2",
+        "fetchedAt": "2026-11-17T19:28:02.835Z"
+      },
+      {
+        "version": "0.15.1",
+        "engines": {},
+        "peerDependencies": {},
+        "dependencies": {
+          "@types/validator": "^13.15.3",
+          "libphonenumber-js": "^1.11.1",
+          "validator": "^13.15.22"
+        },
+        "optionalPeers": [],
+        "deprecated": false,
+        "name": "class-validator",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/class-validator",
+        "fetchedAt": "2026-11-17T19:28:03.322Z"
+      },
+      {
+        "version": "0.5.1",
+        "engines": {},
+        "peerDependencies": {},
+        "dependencies": {},
+        "optionalPeers": [],
+        "deprecated": false,
+        "name": "class-transformer",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/class-transformer",
+        "fetchedAt": "2026-11-17T19:28:03.024Z"
+      },
+      {
+        "version": "6.0.3",
+        "engines": {
+          "node": ">=14.17"
+        },
+        "peerDependencies": {},
+        "dependencies": {},
+        "optionalPeers": [],
+        "deprecated": false,
+        "name": "typescript",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/typescript",
+        "fetchedAt": "2026-11-17T19:28:05.674Z"
+      },
+      {
+        "version": "12.2.2",
+        "engines": {
+          "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+        },
+        "peerDependencies": {},
+        "dependencies": {
+          "ms": "^2.1.2",
+          "ini": "^7.0.0",
+          "tar": "^7.5.22",
+          "diff": "^8.0.2",
+          "glob": "^13.0.6",
+          "nopt": "^10.0.1",
+          "read": "^6.0.0",
+          "ssri": "^14.0.0",
+          "archy": "~1.0.0",
+          "chalk": "^5.6.2",
+          "p-map": "^7.0.4",
+          "which": "^7.0.0",
+          "abbrev": "^5.0.0",
+          "pacote": "^22.0.1",
+          "semver": "^7.8.6",
+          "cacache": "^21.0.1",
+          "ci-info": "^4.4.0",
+          "is-cidr": "^7.0.0",
+          "minipass": "^7.1.3",
+          "node-gyp": "^13.0.0",
+          "proc-log": "^7.0.0",
+          "bin-links": "^7.0.1",
+          "libnpmorg": "^9.0.0",
+          "minimatch": "^10.2.5",
+          "treeverse": "^3.0.0",
+          "@npmcli/fs": "^6.0.0",
+          "libnpmdiff": "^9.0.4",
+          "libnpmexec": "^11.0.5",
+          "libnpmfund": "^8.0.4",
+          "libnpmpack": "^10.0.4",
+          "libnpmteam": "^9.0.0",
+          "text-table": "~0.2.0",
+          "@npmcli/git": "^8.0.0",
+          "fs-minipass": "^3.0.3",
+          "graceful-fs": "^4.2.11",
+          "npm-profile": "^13.0.1",
+          "libnpmaccess": "^11.0.0",
+          "libnpmsearch": "^10.0.0",
+          "@sigstore/tuf": "^5.0.0",
+          "libnpmpublish": "^12.0.1",
+          "libnpmversion": "^9.0.0",
+          "@npmcli/config": "^11.2.0",
+          "@npmcli/redact": "^5.0.0",
+          "supports-color": "^10.2.2",
+          "hosted-git-info": "^10.1.1",
+          "npm-package-arg": "^14.0.0",
+          "qrcode-terminal": "^0.12.0",
+          "@npmcli/arborist": "^10.0.4",
+          "npm-audit-report": "^8.0.0",
+          "init-package-json": "^9.0.0",
+          "make-fetch-happen": "^16.0.1",
+          "minipass-pipeline": "^1.2.4",
+          "npm-pick-manifest": "^12.0.0",
+          "npm-user-validate": "^5.0.0",
+          "@npmcli/run-script": "^11.0.0",
+          "npm-install-checks": "^9.0.0",
+          "npm-registry-fetch": "^20.0.1",
+          "tiny-relative-date": "^2.0.2",
+          "fastest-levenshtein": "^1.0.16",
+          "parse-conflict-json": "^6.0.0",
+          "@npmcli/package-json": "^8.0.0",
+          "@npmcli/promise-spawn": "^10.0.1",
+          "spdx-expression-parse": "^4.0.0",
+          "@npmcli/map-workspaces": "^6.0.0",
+          "validate-npm-package-name": "^8.0.0",
+          "@npmcli/metavuln-calculator": "^10.0.0",
+          "@isaacs/string-locale-compare": "^1.1.0",
+          "json-parse-even-better-errors": "^6.0.0"
+        },
+        "optionalPeers": [],
+        "deprecated": false,
+        "name": "npm",
+        "prerelease": false,
+        "registrySource": "https://registry.npmjs.org/npm",
+        "fetchedAt": "2026-11-17T19:28:03.707Z"
+      }
+    ],
+    "officialSources": [
+      {
+        "url": "https://docs.nestjs.com/migration-guide",
+        "purpose": "Nest 12 ESM, Node floors, TypeScript 6 migration",
+        "checkedAt": "2026-11-17T19:20:52.277Z"
+      },
+      {
+        "url": "https://docs.nestjs.com/security/authentication",
+        "purpose": "Current auth module guidance (not chosen automatically); JWT primitive API separately referenced",
+        "checkedAt": "2026-11-17T19:20:52.277Z"
+      },
+      {
+        "url": "https://github.com/nestjs/jwt",
+        "purpose": "Official JWT module API",
+        "checkedAt": "2026-11-17T19:20:52.277Z"
+      },
+      {
+        "url": "https://www.prisma.io/docs/guides/upgrade-prisma-orm/v7",
+        "purpose": "Prisma 7 ESM/config/client/driver changes",
+        "checkedAt": "2026-11-17T19:20:52.277Z"
+      },
+      {
+        "url": "https://www.prisma.io/docs/orm/v7/core-concepts/supported-databases/database-drivers",
+        "purpose": "PostgreSQL pg driver adapter",
+        "checkedAt": "2026-11-17T19:20:52.277Z"
+      },
+      {
+        "url": "https://node-postgres.com/",
+        "purpose": "PostgreSQL driver and Node compatibility",
+        "checkedAt": "2026-11-17T19:20:52.277Z"
+      },
+      {
+        "url": "https://github.com/ranisalt/node-argon2",
+        "purpose": "Argon2id and native binding requirements",
+        "checkedAt": "2026-11-17T19:20:52.277Z"
+      },
+      {
+        "url": "https://github.com/nodejs/Release",
+        "purpose": "Node LTS lifecycle",
+        "checkedAt": "2026-11-17T19:20:52.277Z"
+      },
+      {
+        "url": "https://github.com/npm/node-semver",
+        "purpose": "Semver ranges, subset and prerelease semantics",
+        "checkedAt": "2026-11-17T19:20:52.277Z"
+      }
+    ],
+    "reasons": [
+      "Metadata-compatible candidate only; integration-tested recipe support is pending"
+    ],
+    "observations": [
+      "prisma latest tag 8.0.0-rc.34 is a prerelease, not stable; retaining exact recipe 7.10.1",
+      "typescript newest observed stable 7.0.2 (new major); not selected automatically (recipe pins 6.0.3)"
+    ]
+  }
+}

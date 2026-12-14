@@ -1,0 +1,5 @@
+model Note {
+ id String @id
+ title String
+ ownerId String
+}
